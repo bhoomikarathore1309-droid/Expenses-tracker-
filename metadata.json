@@ -1,0 +1,6 @@
+{
+  "name": "DayLedger",
+  "description": "Track daily expenses, set custom daily spending limits, receive 80% budget warnings, and get instant alerts to prevent overspending.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
